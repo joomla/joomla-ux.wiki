@@ -1,0 +1,1 @@
+![](/joomla-ux/general/blob/master/_img/JUX_presentation.png)
